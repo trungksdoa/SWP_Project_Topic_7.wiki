@@ -1,25 +1,15 @@
-### [[Trang chủ|Home]]
+### Menu
 
-### Tổng quan
-* [[Giới thiệu|Introduction]]
-* [[Tính năng chính|Key-Features]]
-
-### Quản lý
-* [[Quản lý hồ cá|Pond-Management]]
-* [[Quản lý cá Koi|Koi-Management]]
-* [[Thông số nước|Water-Parameters]]
-
-### Tính toán
-* [[Thức ăn|Food-Calculation]]
-* [[Muối|Salt-Calculation]]
-
-### Mua sắm
-* [[Đặt mua sản phẩm|Product-Ordering]]
-
-### Thông tin
-* [[Tin tức & Blog|News-and-Blog]]
-* [[Về chúng tôi|About-Us]]
-* [[Liên hệ|Contact]]
+* [Trang chủ](Home)
+* [Tính năng chính](Key-Features)
+* [Quản lý hồ cá](Pond-Management)
+* [Quản lý cá Koi](Koi-Management)
+* [Quản lý thông số nước](Water-Parameters)
+* [Tính toán thức ăn và muối](Calculations)
+* [Đặt mua sản phẩm](Product-Ordering)
+* [Tin tức và blog](News-and-Blog)
+* [Về chúng tôi](About-Us)
+* [Liên hệ](Contact)
 
 ---
-[Trang web chính](https://www.koicaresystem.com)
+[Website chính](https://www.koicaresystem.com)
